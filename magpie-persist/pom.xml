@@ -14,7 +14,7 @@
     <maven.compiler.target>17</maven.compiler.target>
     <jakarta.persistence.version>3.1.0</jakarta.persistence.version>
     <hibernate.version>6.4.4.Final</hibernate.version>
-    <postgresql.driver.version>42.6.0</postgresql.driver.version>
+    <postgresql.driver.version>42.7.12</postgresql.driver.version>
     <flyway.version>7.10.0</flyway.version>
   </properties>
 
